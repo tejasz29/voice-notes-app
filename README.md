@@ -43,4 +43,4 @@ Then open `http://localhost:3000`
 3. Go to Settings → Pages
 4. Set Source to:  main branch / root folder
 5. Save → wait ~60 seconds
-6. Visit: https://yourusername.github.io/voice-notes
+
