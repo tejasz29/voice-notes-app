@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎙️ Voice Notes</h1>
+  <p>Speak to create, manage, and export your notes</p>
+</header>
+
+<div class="app">
+  <div class="mic-area" id="micArea">
+    <button class="mic-btn" id="micBtn" onclick="toggleListening()" title="Press Space or click">
+      <div class="mic-ring"></div>🎤
+    </button>
+    <div class="status-pill" id="statusPill">
+      <div class="status-dot"></div>
+      <span id="statusText">Click mic to start</span>
+    </div>
+  </div>
+
+  <div class="transcript-box" id="transcriptBox">
+    <span>Your spoken words will appear here…</span>
+  </div>
+
+  <div class="commands">
+    <div class="cmd-chip"><strong>"Add note [text]"</strong> — save a note</div>
+    <div class="cmd-chip"><strong>"Read notes"</strong> — hear all notes</div>
+    <div class="cmd-chip"><strong>"Delete last"</strong> — remove newest</div>
+    <div class="cmd-chip"><strong>"Delete note [n]"</strong> — remove by #</div>
+    <div class="cmd-chip"><strong>"Clear all"</strong> — wipe everything</div>
+    <div class="cmd-chip"><strong>"Export notes"</strong> — download .txt</div>
+    <div class="cmd-chip"><strong>"How many notes"</strong> — count</div>
+  </div>
+
+  <div class="notes-header">
+    <h2 id="notesTitle">Notes (0)</h2>
+    <div class="notes-actions">
+      <button class="btn-sm" onclick="readAllNotes()">🔊 Read All</button>
+      <button class="btn-sm" onclick="exportNotes()">⬇️ Export</button>
+      <button class="btn-sm danger" onclick="clearAll()">🗑 Clear All</button>
+    </div>
+  </div>
+
+  <div class="notes-list" id="notesList"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
